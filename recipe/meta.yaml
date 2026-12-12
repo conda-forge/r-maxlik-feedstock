@@ -3,7 +3,7 @@
 
 package:
   name: r-maxlik
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 554cdc9985f818d7e6a7b138cd9953aee34861795a5ff799979ec0c8616b6c1a
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
